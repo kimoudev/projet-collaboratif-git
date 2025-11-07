@@ -1,0 +1,1 @@
+echo "Je m'appelle Ines et je travaille sur la page d'accueil." 
